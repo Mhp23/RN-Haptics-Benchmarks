@@ -57,7 +57,7 @@ Expo Android Haptics | Total: 375.85ms | Average: 1.879ms per call
 
 ## Full Detailed Report
 
-This report contains the detailed statistical breakdown of performance tests comparing `react-native-haptics-feedback` and `expo-haptics`. All time values are in milliseconds (ms).
+This report contains the detailed statistical breakdown of performance tests comparing `@mhpdev/react-native-haptics` and `expo-haptics`. All time values are in milliseconds (ms).
 
 ## iOS (iPhone 14 Pro Max) 📱
 
